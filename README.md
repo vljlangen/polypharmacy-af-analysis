@@ -2,6 +2,9 @@
 
 Analysis of polypharmacy patterns in Finnish AF patients using FinACAF registry data.
 
+**Author:** Ville Langén  
+**License:** MIT
+
 ## Data Sources
 
 - `prescriptions_before_af.sav` - Drug prescriptions before AF diagnosis
